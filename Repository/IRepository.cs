@@ -1,5 +1,6 @@
-﻿using Test2.DTOs;
 
+﻿using Test2.DTOs;
+using Microsoft.EntityFrameworkCore.Diagnostics;
 namespace Test2.Repository
 {
     public interface IRepository<TEntity>
@@ -10,6 +11,5 @@ namespace Test2.Repository
         void Update(TEntity entity);
         void Delete(TEntity entity);
         Task Save();
-
     }
 }

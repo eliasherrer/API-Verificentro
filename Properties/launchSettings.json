@@ -4,8 +4,13 @@
     "windowsAuthentication": false,
     "anonymousAuthentication": true,
     "iisExpress": {
+<<<<<<< HEAD
       "applicationUrl": "http://localhost:20545",
       "sslPort": 44309
+=======
+      "applicationUrl": "http://localhost:40841",
+      "sslPort": 44374
+>>>>>>> 0a15974fb3ac2140ae3f364ea3f05e2a750bfe51
     }
   },
   "profiles": {
@@ -14,7 +19,11 @@
       "dotnetRunMessages": true,
       "launchBrowser": true,
       "launchUrl": "swagger",
+<<<<<<< HEAD
       "applicationUrl": "http://localhost:5191",
+=======
+      "applicationUrl": "http://localhost:5285",
+>>>>>>> 0a15974fb3ac2140ae3f364ea3f05e2a750bfe51
       "environmentVariables": {
         "ASPNETCORE_ENVIRONMENT": "Development"
       }
@@ -24,7 +33,11 @@
       "dotnetRunMessages": true,
       "launchBrowser": true,
       "launchUrl": "swagger",
+<<<<<<< HEAD
       "applicationUrl": "https://localhost:7043;http://localhost:5191",
+=======
+      "applicationUrl": "https://localhost:7199;http://localhost:5285",
+>>>>>>> 0a15974fb3ac2140ae3f364ea3f05e2a750bfe51
       "environmentVariables": {
         "ASPNETCORE_ENVIRONMENT": "Development"
       }
